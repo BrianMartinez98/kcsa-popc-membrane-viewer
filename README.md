@@ -19,7 +19,7 @@ This repository presents the training workflow completed before the later SMALP/
 After publishing the repo with GitHub Pages, the viewer will be available at:
 
 ```text
-https://YOUR-GITHUB-USERNAME.github.io/kcsa-membrane-3dmol-viewer/
+https://BrianMartinez98.github.io/kcsa-membrane-3dmol-viewer/
 ```
 
 The page loads:
