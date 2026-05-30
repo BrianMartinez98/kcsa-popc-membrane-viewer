@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KcsA POPC Membrane Tutorial Viewer</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://3Dmol.org/build/3Dmol-min.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">VMD tutorial reproduction · membrane protein visualization</p>
+      <h1>KcsA in a POPC membrane</h1>
+      <p class="subtitle">
+        Interactive 3D viewer for a tutorial system containing a KcsA-like potassium channel,
+        POPC membrane lipids, TIP3 water, and ions. This page is meant to document the
+        pre-SMALP training workflow separately from the later research project.
+      </p>
+      <div class="hero-links">
+        <a href="#viewer-card">Open viewer</a>
+        <a href="docs/01_project_overview.md">Read workflow notes</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="viewer-card" class="viewer-card">
+      <div class="viewer-header">
+        <div>
+          <h2>Interactive molecular viewer</h2>
+          <p>
+            Rotate, zoom, and switch molecular components on/off. The model is loaded from
+            <code>public/kcsa_popcwi.pdb</code> using 3Dmol.js.
+          </p>
+        </div>
+        <div class="status" id="load-status">Loading structure...</div>
+      </div>
+
+      <div id="viewer"></div>
+
+      <div class="controls">
+        <button onclick="showFullSystem()">Full system</button>
+        <button onclick="showProtein()">Protein only</button>
+        <button onclick="showProteinSurface()">Protein surface</button>
+        <button onclick="showMembrane()">POPC membrane</button>
+        <button onclick="showWaterIons()">Water + ions</button>
+        <button onclick="showIonOnly()">Ions only</button>
+        <button onclick="showChain('A')">Chain A</button>
+        <button onclick="showChain('B')">Chain B</button>
+        <button onclick="showChain('C')">Chain C</button>
+        <button onclick="showChain('D')">Chain D</button>
+        <button onclick="resetView()">Reset view</button>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article>
+        <h2>What this system contains</h2>
+        <ul>
+          <li><strong>Protein:</strong> four chains, A-D, consistent with a tetrameric KcsA-style channel.</li>
+          <li><strong>Membrane:</strong> POPC lipids.</li>
+          <li><strong>Solvent:</strong> TIP3 water molecules.</li>
+          <li><strong>Ions:</strong> potassium and chloride ions.</li>
+        </ul>
+      </article>
+
+      <article>
+        <h2>System summary</h2>
+        <table>
+          <tr><th>Quantity</th><th>Value</th></tr>
+          <tr><td>Total atoms</td><td>45,781</td></tr>
+          <tr><td>Protein chains</td><td>A, B, C, D</td></tr>
+          <tr><td>Protein residues</td><td>103 per chain</td></tr>
+          <tr><td>POPC residues</td><td>27</td></tr>
+          <tr><td>TIP3 water molecules</td><td>3,770</td></tr>
+          <tr><td>Ions</td><td>146</td></tr>
+        </table>
+      </article>
+
+      <article>
+        <h2>Workflow represented here</h2>
+        <ol>
+          <li>Learned VMD basics: loading molecules, rotating, zooming, and changing representations.</li>
+          <li>Used molecular selections to display protein, water, ions, and membrane components.</li>
+          <li>Interpreted a complete membrane-protein environment before moving to the later SMALP project.</li>
+          <li>Converted the final tutorial model into a browser-based 3D molecular viewer.</li>
+        </ol>
+      </article>
+
+      <article>
+        <h2>Useful VMD selections</h2>
+        <pre><code>protein
+resname POPC
+resname TIP3
+resname POT
+resname CLA
+water and within 3 of protein
+chain A B C D</code></pre>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      Built as a small research-portfolio style visualization page using 3Dmol.js.
+      This repository is for the VMD/KcsA membrane tutorial, not the later SMALP research workflow.
+    </p>
+  </footer>
+
+  <script src="viewer.js"></script>
+</body>
+</html>

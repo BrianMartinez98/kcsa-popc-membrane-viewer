@@ -1,0 +1,72 @@
+{
+  "pdb_file": "public/kcsa_popcwi.pdb",
+  "total_atoms": 45781,
+  "residue_atom_counts": {
+    "TIP3": 24879,
+    "POPC": 14472,
+    "LEU": 988,
+    "VAL": 896,
+    "ALA": 680,
+    "ARG": 672,
+    "THR": 504,
+    "TRP": 480,
+    "TYR": 336,
+    "GLY": 308,
+    "GLU": 244,
+    "ILE": 228,
+    "SER": 184,
+    "PRO": 168,
+    "PHE": 160,
+    "HSE": 140,
+    "GLN": 136,
+    "CLA": 79,
+    "MET": 68,
+    "POT": 67,
+    "ASP": 48,
+    "CYS": 44
+  },
+  "residue_counts": {
+    "ALA": 68,
+    "ARG": 28,
+    "ASP": 4,
+    "CLA": 79,
+    "CYS": 4,
+    "GLN": 8,
+    "GLU": 16,
+    "GLY": 44,
+    "HSE": 8,
+    "ILE": 12,
+    "LEU": 52,
+    "MET": 4,
+    "PHE": 8,
+    "POPC": 27,
+    "POT": 67,
+    "PRO": 12,
+    "SER": 16,
+    "THR": 36,
+    "TIP3": 3770,
+    "TRP": 20,
+    "TYR": 16,
+    "VAL": 56
+  },
+  "chain_atom_counts": {
+    "L": 14472,
+    "W": 24879,
+    "A": 1571,
+    "B": 1571,
+    "C": 1571,
+    "D": 1571,
+    "I": 146
+  },
+  "protein_chains": {
+    "A": 103,
+    "B": 103,
+    "C": 103,
+    "D": 103
+  },
+  "lipid_residue_counts": {
+    "POPC": 27
+  },
+  "water_molecules": 3770,
+  "ions": 146
+}
